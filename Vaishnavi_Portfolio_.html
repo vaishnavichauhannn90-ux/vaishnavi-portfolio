@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Vaishnavi — Computer Science Engineering student, developer and problem solver." />
+  <meta name="theme-color" content="#080910" />
+  <title>Vaishnavi | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:#080910;color:#f3f2fa;font-family:Manrope, sans-serif;line-height:1.65;overflow-x:hidden}a{color:inherit;text-decoration:none}.ambient{position:fixed;z-index:-1;filter:blur(100px);opacity:.18;pointer-events:none;border-radius:50%}.ambient-one{width:420px;height:420px;background:#7137ff;top:8%;left:-220px}.ambient-two{width:380px;height:380px;background:#1a76a8;right:-220px;top:55%}.section-wrap{width:min(1120px,calc(100% - 48px));margin:auto}.topbar{height:82px;display:flex;align-items:center;justify-content:space-between;width:min(1120px,calc(100% - 48px));margin:auto;border-bottom:1px solid #ffffff12;position:relative;z-index:5}.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:-.5px;font-size:18px}.brand-mark{width:31px;height:31px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,#a855f7,#5b5ce2);font-size:16px;box-shadow:0 0 24px #9149ef55}.dot,.gradient-text{background:linear-gradient(110deg,#c084fc,#818cf8 55%,#67e8f9);-webkit-background-clip:text;background-clip:text;color:transparent}.nav-links{display:flex;align-items:center;gap:32px;font-size:12px;color:#aaa9bb}.nav-links a:hover{color:#fff}.nav-cta{padding:10px 16px;border:1px solid #a78bfa55;border-radius:7px;color:#eee!important}.nav-cta span{color:#c4b5fd;margin-left:7px}.menu-toggle{display:none;background:none;color:white;border:0;font-size:22px}.hero{min-height:690px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;position:relative;padding-top:30px;padding-bottom:85px}.eyebrow,.hero-kicker,.mini-label,.project-type{font-family:"DM Mono",monospace;font-size:10px;letter-spacing:1.7px;color:#9c91b8}.eyebrow{display:flex;align-items:center;gap:10px}.status-dot{width:7px;height:7px;border-radius:50%;background:#72e6bb;box-shadow:0 0 12px #72e6bb}.hero-kicker{margin:35px 0 5px;color:#b5b0c7}.hero h1{font-size:clamp(58px,8vw,94px);letter-spacing:-6px;line-height:1.05;margin:0;font-weight:800}.hero h2{font-size:clamp(25px,3.1vw,39px);line-height:1.25;letter-spacing:-1.8px;margin:18px 0}.hero-description{max-width:500px;color:#a7a6b6;font-size:14px;line-height:1.9}.hero-actions{display:flex;gap:12px;margin-top:30px}.button{display:inline-flex;align-items:center;gap:22px;padding:13px 18px;border-radius:7px;font-size:12px;font-weight:700;transition:.25s}.button:hover{transform:translateY(-3px)}.button-primary{background:linear-gradient(110deg,#8955ed,#635ee9);box-shadow:0 8px 30px #7046e544}.button-ghost{border:1px solid #ffffff24;background:#ffffff05}.hero-meta{display:flex;gap:22px;margin-top:37px;color:#79798d;font-size:10px}.hero-art{height:420px;display:grid;place-items:center;position:relative}.code-window{width:min(420px,100%);background:linear-gradient(145deg,#171725,#10111b);border:1px solid #ffffff20;border-radius:13px;box-shadow:0 35px 100px #0009,0 0 70px #8051ef17;transform:rotate(2deg);overflow:hidden;position:relative;z-index:1}.window-bar{height:43px;border-bottom:1px solid #ffffff12;display:flex;align-items:center;gap:6px;padding:0 15px;color:#74748a;font:10px "DM Mono"}.window-bar i{width:7px;height:7px;border-radius:50%;background:#ff6b79}.window-bar i:nth-child(2){background:#e9c46a}.window-bar i:nth-child(3){background:#65d6a2}.window-bar span{margin-left:12px}.code-lines{padding:25px 20px 28px;font:11px/2.35 "DM Mono",monospace;color:#d8d6e6}.code-lines p{margin:0}.code-lines b{display:inline-block;width:25px;color:#5d5c70;font-weight:400}.purple{color:#c084fc}.cyan{color:#67e8f9}.green{color:#9ee6bd}.cursor{display:inline-block;width:6px;height:13px;background:#b78cff;vertical-align:middle;animation:blink 1s infinite}.window-footer{border-top:1px solid #ffffff12;padding:11px 16px;display:flex;justify-content:space-between;color:#77758d;font:9px "DM Mono";letter-spacing:1px}.window-footer span:first-child{color:#76d9b1}.orbit{position:absolute;border:1px solid #a78bfa22;border-radius:50%;width:440px;height:440px}.orbit-b{width:510px;height:510px;border-color:#67e8f911}.floating-chip{position:absolute;padding:10px 14px;border:1px solid #ffffff1d;background:#171724dd;backdrop-filter:blur(10px);border-radius:7px;color:#d9d4e8;font-size:10px;box-shadow:0 12px 30px #0005}.chip-top{top:60px;right:5px}.chip-bottom{bottom:53px;left:5px}.chip-icon{color:#c4b5fd}.scroll-cue{position:absolute;bottom:26px;left:0;color:#68687c;font:9px "DM Mono";letter-spacing:1.7px;display:flex;align-items:center;gap:12px}.scroll-cue span{height:1px;width:34px;background:#a78bfa}.section-block{padding-top:105px;padding-bottom:45px}.section-heading{margin-bottom:35px}.section-heading h2,.contact-panel h2{font-size:clamp(32px,4.5vw,49px);letter-spacing:-2.5px;line-height:1.2;margin:12px 0}.section-subtitle{color:#88889d;font-size:13px;margin-top:8px}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel,.stat-card,.skill-panel{background:linear-gradient(145deg,#151521,#10111a);border:1px solid #ffffff12;border-radius:11px}.about-copy{padding:32px}.about-copy p:not(.lead){color:#9998aa;font-size:13px;line-height:1.95}.lead{font-size:19px;line-height:1.6;font-weight:700;letter-spacing:-.4px;margin:0 0 13px}.about-note{border-top:1px solid #ffffff12;margin-top:26px;padding-top:18px;color:#bdb6d2;font-size:11px}.about-note span{color:#c084fc;margin-right:8px}.stats-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.stat-card{padding:22px;display:flex;flex-direction:column;justify-content:center;min-height:135px}.stat-card strong{font-size:27px;letter-spacing:-1px;margin:5px 0}.stat-card small{font:9px "DM Mono";letter-spacing:1px;color:#828196}.stat-icon{color:#c084fc;font-size:18px}.stat-card.wide{grid-column:span 2;min-height:120px}.stat-card.wide strong{font-size:19px}.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill-panel{padding:24px;min-height:205px;transition:.25s}.skill-panel:hover,.profile-card:hover{border-color:#9b7afc66;transform:translateY(-4px)}.skill-panel-head{display:flex;justify-content:space-between;align-items:center}.panel-symbol{font-size:23px;color:#c084fc}.mini-label{font-size:9px}.skill-panel h3{font-size:17px;margin:19px 0}.tag-list{display:flex;flex-wrap:wrap;gap:7px}.tag-list span{font-size:10px;color:#c2bfd0;background:#ffffff08;border:1px solid #ffffff12;border-radius:5px;padding:6px 9px}.project-card{display:grid;grid-template-columns:1fr 1fr;overflow:hidden;border:1px solid #ffffff16;border-radius:13px;background:#11121c}.project-visual{min-height:470px;display:grid;place-items:center;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 45%,#48307766,transparent 55%),linear-gradient(140deg,#171629,#0e1019)}.project-orb{position:absolute;width:340px;height:340px;border:1px solid #a78bfa2c;border-radius:50%;box-shadow:0 0 90px #7847c51c,inset 0 0 60px #7847c51c}.dashboard-mock{width:78%;max-width:360px;position:relative;z-index:1;padding:20px;background:#10111a;border:1px solid #ffffff24;border-radius:9px;box-shadow:0 25px 70px #0009;transform:rotate(-3deg)}.mock-top{display:flex;justify-content:space-between;font-weight:800;font-size:16px}.mock-live{font:8px "DM Mono";color:#72dcb0;letter-spacing:1px}.mock-label{font:8px "DM Mono";letter-spacing:1.3px;color:#85839a;margin:24px 0 10px}.mock-metrics{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mock-metrics div,.mock-savings{background:#ffffff07;border:1px solid #ffffff0d;padding:12px;border-radius:5px}.mock-metrics small,.mock-savings small{display:block;color:#89869f;font:7px "DM Mono";letter-spacing:.6px}.mock-metrics b{font-size:24px;display:block;margin-top:5px}.mock-metrics em{font-size:9px;font-style:normal;color:#aaa}.mock-savings{margin-top:8px}.mock-savings strong{font-size:26px;display:block;color:#a78bfa;margin:3px 0}.mock-bar{height:4px;background:#ffffff13;border-radius:5px}.mock-bar i{display:block;width:76%;height:100%;background:linear-gradient(90deg,#8b5cf6,#67e8f9);border-radius:5px}.mock-foot{font:7px "DM Mono";color:#77758b;letter-spacing:1px;margin-top:17px;display:flex;justify-content:space-between}.mock-foot span{color:#a78bfa}.visual-caption{position:absolute;bottom:20px;left:24px;color:#6c6882;font:9px "DM Mono";letter-spacing:2px}.project-info{padding:42px 35px}.project-type{color:#b79cf5;font-size:9px}.project-info h3{font-size:38px;letter-spacing:-2px;margin:10px 0 0}.project-subtitle{font-size:13px;font-weight:700;color:#d7d4e2;margin:0 0 16px}.project-info>p:not(.project-subtitle){font-size:12px;line-height:1.9;color:#9291a4}.feature-list{padding-left:17px;color:#b9b6c7;font-size:11px;line-height:2.1}.feature-list li::marker{color:#a78bfa}.project-tags{margin-top:20px}.project-actions{display:flex;align-items:center;gap:20px;margin-top:26px}.text-link{font-size:11px;color:#c4b5fd;font-weight:700}.link-placeholder{font-size:9px;color:#666579}.profile-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.profile-card{display:flex;align-items:center;gap:13px;padding:20px 17px;border:1px solid #ffffff15;background:#13141e;border-radius:9px;transition:.25s;min-width:0}.profile-icon{width:37px;height:37px;display:grid;place-items:center;border-radius:9px;background:#8b5cf622;color:#c4b5fd;font-weight:800;font-size:15px}.code-icon{font-size:19px}.profile-card h3{font-size:13px;margin:0}.profile-card p{font-size:9px;color:#858499;margin:3px 0 0}.external-arrow{margin-left:auto;color:#a78bfa}.pending-label{margin-left:auto;font:7px "DM Mono";color:#77758b;letter-spacing:.5px}.contact-section{padding-bottom:100px}.contact-panel{border:1px solid #a78bfa35;border-radius:13px;padding:48px;background:radial-gradient(circle at 80% 0%,#55328a33,transparent 40%),#12131e;display:grid;grid-template-columns:1.2fr .8fr;gap:40px}.contact-panel h2{font-size:clamp(38px,5vw,57px);margin:17px 0}.contact-copy{max-width:400px;color:#9998aa;font-size:12px;line-height:1.9;margin-bottom:26px}.contact-details{align-self:center;border-left:1px solid #ffffff17;padding-left:40px;display:flex;flex-direction:column;gap:13px}.contact-details>a{font-size:12px;color:#ded9ef}.social-label{margin-top:23px}.contact-socials{display:flex;gap:18px;font-size:11px;color:#b8a3ed}.footer{min-height:85px;border-top:1px solid #ffffff12;display:flex;align-items:center;justify-content:space-between;color:#77768a;font-size:10px}.footer .brand{color:#eee}.reveal{opacity:1;transform:none;transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:translateY(0)}@keyframes blink{50%{opacity:0}}@media(max-width:800px){.nav-links{gap:17px}.hero{min-height:auto;padding-top:90px;grid-template-columns:1fr;padding-bottom:90px}.hero-art{height:390px;margin-top:30px}.hero-copy{z-index:2}.scroll-cue{bottom:20px}.project-card{grid-template-columns:1fr}.project-visual{min-height:390px}.skills-grid{grid-template-columns:1fr 1fr}.profile-grid{grid-template-columns:1fr}.contact-panel{padding:32px;grid-template-columns:1fr}.contact-details{border-left:0;border-top:1px solid #ffffff17;padding:25px 0 0}.section-block{padding-top:75px}}@media(max-width:560px){.section-wrap,.topbar{width:calc(100% - 36px)}.topbar{height:70px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:69px;left:0;right:0;background:#11121d;border:1px solid #ffffff18;border-radius:9px;padding:18px;flex-direction:column;align-items:stretch;gap:17px}.nav-links.open{display:flex}.nav-cta{text-align:center}.hero{padding-top:65px}.hero h1{font-size:64px;letter-spacing:-4px}.hero h2{font-size:28px}.hero-meta{flex-direction:column;gap:8px}.hero-art{height:330px}.code-window{width:94%}.orbit{width:330px;height:330px}.orbit-b{width:380px;height:380px}.chip-top{right:-3px;top:25px}.chip-bottom{left:-3px;bottom:25px}.about-grid,.skills-grid{grid-template-columns:1fr}.stat-card{min-height:120px}.project-visual{min-height:340px}.dashboard-mock{width:85%}.project-info{padding:30px 23px}.project-info h3{font-size:33px}.contact-panel{padding:27px 22px}.footer{padding:20px 0;gap:14px;flex-wrap:wrap}.footer>span:nth-child(2){order:3;width:100%}.section-heading h2{font-size:36px}}
+</style>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">V</span><span>vaishnavi<span class="dot">.</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#profiles">Profiles</a><a href="#contact" class="nav-cta">Let's connect <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> OPEN TO LEARNING & OPPORTUNITIES</div>
+        <p class="hero-kicker">HELLO, WORLD! I'M</p>
+        <h1>Vaishnavi<span class="gradient-text">.</span></h1>
+        <h2>Building ideas into<br><span class="gradient-text">intelligent experiences.</span></h2>
+        <p class="hero-description">A Computer Science Engineering student who enjoys turning problems into practical software solutions through code, curiosity and creativity.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#projects">Explore my work <span>↘</span></a><a class="button button-ghost" href="#contact">Get in touch <span>↗</span></a></div>
+        <div class="hero-meta"><span>📍 Hyderabad, India</span><span>🎓 CMRIT · B.Tech CSE · 2029</span></div>
+      </div>
+      <div class="hero-art reveal">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="code-window">
+          <div class="window-bar"><i></i><i></i><i></i><span>vaishnavi.py</span></div>
+          <div class="code-lines">
+            <p><b>01</b> <span class="purple">class</span> <span class="cyan">Developer</span>:</p>
+            <p><b>02</b> &nbsp;&nbsp;name = <span class="green">"Vaishnavi"</span></p>
+            <p><b>03</b> &nbsp;&nbsp;focus = [</p>
+            <p><b>04</b> &nbsp;&nbsp;&nbsp;&nbsp;<span class="green">"Software Development"</span>,</p>
+            <p><b>05</b> &nbsp;&nbsp;&nbsp;&nbsp;<span class="green">"Problem Solving"</span></p>
+            <p><b>06</b> &nbsp;&nbsp;]</p>
+            <p><b>07</b> &nbsp;&nbsp;<span class="purple">def</span> <span class="cyan">build</span>(self):</p>
+            <p><b>08</b> &nbsp;&nbsp;&nbsp;&nbsp;<span class="purple">return</span> <span class="green">"Keep creating."</span><span class="cursor"></span></p>
+          </div>
+          <div class="window-footer"><span>● SYSTEM ONLINE</span><span>PYTHON 3</span></div>
+        </div>
+        <div class="floating-chip chip-top">✦ Curious mind</div><div class="floating-chip chip-bottom">{" "} <span class="chip-icon">⌘</span> Always building</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section-wrap section-block" id="about">
+      <div class="section-heading reveal"><p class="eyebrow">01 / ABOUT</p><h2>A little about <span class="gradient-text">me.</span></h2></div>
+      <div class="about-grid">
+        <div class="about-copy panel reveal"><p class="lead">I’m a CSE student with a builder’s mindset and a growing passion for software development.</p><p>Currently pursuing my B.Tech at CMR Institute of Technology, Hyderabad, I enjoy exploring programming, developing practical applications and solving problems through technology. I’m always looking to learn, collaborate and turn promising ideas into useful products.</p><div class="about-note"><span>✳</span> Learning by building. Improving with every iteration.</div></div>
+        <div class="stats-grid reveal">
+          <div class="stat-card"><span class="stat-icon">⌁</span><strong>2nd</strong><small>YEAR STUDENT</small></div>
+          <div class="stat-card"><span class="stat-icon">◈</span><strong>7.83</strong><small>CGPA</small></div>
+          <div class="stat-card wide"><span class="stat-icon">◎</span><strong>CMR Institute of Technology</strong><small>B.TECH · COMPUTER SCIENCE & ENGINEERING</small></div>
+          <div class="stat-card"><span class="stat-icon">⌖</span><strong>2029</strong><small>GRADUATION</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block" id="skills">
+      <div class="section-heading reveal"><p class="eyebrow">02 / TOOLKIT</p><h2>Things I work <span class="gradient-text">with.</span></h2><p class="section-subtitle">The languages, concepts and tools I’m learning and using to build.</p></div>
+      <div class="skills-grid reveal">
+        <article class="skill-panel"><div class="skill-panel-head"><span class="panel-symbol">⌨</span><span class="mini-label">01 — CODE</span></div><h3>Programming</h3><div class="tag-list"><span>Python</span><span>Java</span><span>C</span></div></article>
+        <article class="skill-panel"><div class="skill-panel-head"><span class="panel-symbol">◫</span><span class="mini-label">02 — THINK</span></div><h3>Core concepts</h3><div class="tag-list"><span>Data Structures</span><span>OOP</span><span>Problem Solving</span></div></article>
+        <article class="skill-panel"><div class="skill-panel-head"><span class="panel-symbol">⌘</span><span class="mini-label">03 — BUILD</span></div><h3>Tools & technologies</h3><div class="tag-list"><span>FastAPI</span><span>NumPy</span><span>Machine Learning</span><span>Git & GitHub</span></div></article>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block" id="projects">
+      <div class="section-heading reveal"><p class="eyebrow">03 / SELECTED WORK</p><h2>Projects with <span class="gradient-text">purpose.</span></h2><p class="section-subtitle">A closer look at an idea I’ve been helping bring to life.</p></div>
+      <article class="project-card reveal">
+        <div class="project-visual"><div class="project-orb"></div><div class="dashboard-mock"><div class="mock-top"><span>sam<span class="gradient-text">ooh</span></span><span class="mock-live">● LIVE CONCEPT</span></div><div class="mock-label">GROUP PROCUREMENT OVERVIEW</div><div class="mock-metrics"><div><small>PARTICIPATING STORES</small><b>05</b></div><div><small>ORDER QUANTITY</small><b>112 <em>cartons</em></b></div></div><div class="mock-savings"><small>DEMO ESTIMATED SAVINGS</small><strong>₹2,800</strong><div class="mock-bar"><i></i></div></div><div class="mock-foot">AI-ASSISTED PROCUREMENT <span>↗</span></div></div><span class="visual-caption">PROJECT / 001</span></div>
+        <div class="project-info"><div class="project-type">AI · PROCUREMENT · SOCIAL IMPACT</div><h3>Samooh</h3><p class="project-subtitle">AI-powered group procurement & price arbitrage platform</p><p>Samooh helps local Kirana stores collaborate on bulk purchasing, compare product prices and discover potential savings through coordinated procurement.</p><ul class="feature-list"><li>AI-assisted demand forecasting</li><li>Retailer clustering by geographical proximity</li><li>Group procurement recommendations</li><li>Price comparison and savings analysis</li><li>Environmental impact estimation</li></ul><div class="tag-list project-tags"><span>Python</span><span>FastAPI</span><span>NumPy</span><span>Random Forest</span></div><div class="project-actions"><a class="text-link disabled-link" href="#contact" aria-label="Ask me about the Samooh project">Discuss project ↗</a><span class="link-placeholder">GitHub URL to be added</span></div></div>
+      </article>
+    </section>
+
+    <section class="section-wrap section-block" id="profiles">
+      <div class="section-heading reveal"><p class="eyebrow">04 / FIND ME ONLINE</p><h2>Let’s connect <span class="gradient-text">digitally.</span></h2></div>
+      <div class="profile-grid reveal">
+        <a class="profile-card" href="https://www.linkedin.com/in/vaishnavi-chauhan-23a152392/" target="_blank" rel="noopener"><span class="profile-icon">in</span><div><h3>LinkedIn</h3><p>Professional updates & connections</p></div><span class="external-arrow">↗</span></a>
+        <a class="profile-card" href="https://leetcode.com/u/vaishnavichauhannn90-ux/" target="_blank" rel="noopener"><span class="profile-icon code-icon">⌘</span><div><h3>LeetCode</h3><p>Problem solving & coding practice</p></div><span class="external-arrow">↗</span></a>
+        <div class="profile-card profile-pending"><span class="profile-icon">⌥</span><div><h3>GitHub</h3><p>Add your GitHub profile URL</p></div><span class="pending-label">COMING SOON</span></div>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block contact-section" id="contact">
+      <div class="contact-panel reveal"><div><p class="eyebrow">05 / CONTACT</p><h2>Have an idea?<br><span class="gradient-text">Let’s talk.</span></h2><p class="contact-copy">Whether it’s a project, a collaboration or an opportunity to learn, I’d be happy to hear from you.</p><a class="button button-primary" href="mailto:vaishnavisingh8577@gmail.com">Send me an email ↗</a></div><div class="contact-details"><span class="mini-label">GET IN TOUCH</span><a href="mailto:vaishnavisingh8577@gmail.com">vaishnavisingh8577@gmail.com ↗</a><span class="mini-label social-label">SOCIALS</span><div class="contact-socials"><a href="https://www.linkedin.com/in/vaishnavi-chauhan-23a152392/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://leetcode.com/u/vaishnavichauhannn90-ux/" target="_blank" rel="noopener">LeetCode ↗</a></div></div></div>
+    </section>
+  </main>
+  <footer class="footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">V</span><span>vaishnavi<span class="dot">.</span></span></a><span>Designed & built with curiosity.</span><span>© <span id="year"></span> Vaishnavi</span></footer>
+  <script>
+const toggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('.nav-links');
+toggle.addEventListener('click', () => {
+  const open = nav.classList.toggle('open');
+  toggle.setAttribute('aria-expanded', String(open));
+  toggle.textContent = open ? '✕' : '☰';
+});
+nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+  nav.classList.remove('open');
+  toggle.setAttribute('aria-expanded', 'false');
+  toggle.textContent = '☰';
+}));
+document.getElementById('year').textContent = new Date().getFullYear();
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+</script>
+</body>
+</html>
